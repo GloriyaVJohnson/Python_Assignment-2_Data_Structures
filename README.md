@@ -48,7 +48,10 @@ This assignment focuses on fundamental Python programming concepts, including Li
 Through this assignment, I practised Python data structures, list operations, dictionary manipulation, set properties, and conditional logic. I also developed a basic understanding of error handling and input validation.
 
 ## Repository Contents
-- `Python_Assignment_2.ipynb` – Jupyter Notebook containing the assignment solutions, explanations, code, and outputs.
+
+1. **README.md** – Project overview, assignment objectives, topics covered, and learning outcomes.
+2. **Python_Assignment_2.ipynb** – Jupyter Notebook containing the assignment solutions, explanations, Python code, and outputs.
+3. **Python_Assignment_2_Instructions.pdf** – Original university assignment instructions provided as a reference document.
 
 ---
 
