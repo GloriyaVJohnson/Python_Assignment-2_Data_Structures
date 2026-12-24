@@ -51,7 +51,7 @@ Through this assignment, I practised Python data structures, list operations, di
 
 1. **README.md** – Project overview, assignment objectives, topics covered, and learning outcomes.
 2. **Python_Assignment_2.ipynb** – Jupyter Notebook containing the assignment solutions, explanations, Python code, and outputs.
-3. **Python_Assignment_2_Instructions.pdf** – Original university assignment instructions provided as a reference document.
+3. **Python_Assignment_2_Instructions.pdf** – Original assignment instructions provided as a reference document.
 
 ---
 
